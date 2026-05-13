@@ -7,7 +7,25 @@ from utils import get_risk_label
 app = Flask(__name__)
 CORS(app)
 
-model = joblib.load('war_model.pkl')
+import os
+import pandas as pd
+from sklearn.ensemble import RandomForestRegressor
+
+MODEL_PATH = "war_model.pkl"
+
+if not os.path.exists(MODEL_PATH):
+
+    data = pd.read_csv("dataset.csv")
+
+    X = data[['war_level', 'oil_price', 'market_drop', 'inflation', 'company_loss']]
+    y = data['gdp_impact']
+
+    model = RandomForestRegressor()
+    model.fit(X, y)
+
+    joblib.dump(model, MODEL_PATH)
+
+model = joblib.load(MODEL_PATH)
 
 @app.route('/')
 def home():
