@@ -1,0 +1,6 @@
+war_level,oil_price,market_drop,inflation,company_loss,gdp_impact
+1,70,2,4,5,-0.5
+2,80,5,5,10,-1.2
+3,95,10,7,20,-2.5
+4,110,18,9,35,-4.0
+5,130,25,12,50,-6.5

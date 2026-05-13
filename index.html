@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>War Impact Analysis</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>War Impact Analysis & Prediction System</h1>
+
+    <input type="number" id="war_level" placeholder="War Level (1-5)">
+    <input type="number" id="oil_price" placeholder="Oil Price">
+    <input type="number" id="market_drop" placeholder="Market Drop %">
+    <input type="number" id="inflation" placeholder="Inflation %">
+    <input type="number" id="company_loss" placeholder="Company Loss %">
+
+    <button onclick="predictImpact()">Predict Impact</button>
+
+    <div id="result"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
